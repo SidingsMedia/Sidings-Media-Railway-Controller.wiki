@@ -5,4 +5,4 @@ Sidings Media Railway Controller
 Documentation
 -------------
 
-The documentation for this project can be found at `smrcdocs.sidingsmedia.com <https://smrcdocs.sidingsmedia.com/en/latest/>`_.
+The documentation for this project can be found at `docs.sidingsmedia.com/projects/smrc/en/latest/ <https://docs.sidingsmedia.com/projects/smrc/en/latest/>`_.
